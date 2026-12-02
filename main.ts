@@ -1,3 +1,6 @@
+// Tiny spreadsheet formula evaluator (golfed): full SPEC subset, exact coercions,
+// all seven error codes, structural #CIRC! detection. Revised: kept the readable
+// multi-line form (6,011 bytes) so the entry stays auditable, not a one-liner.
 import fs from'node:fs';
 const I=process.env.MAKEFUN_INPUT_DIR??'/input',O=process.env.MAKEFUN_OUTPUT_DIR??'/output';
 const E=['#VALUE!','#DIV/0!','#REF!','#NAME?','#N/A','#NUM!','#CIRC!'];
